@@ -3,6 +3,8 @@ import App from "./App.vue";
 import router from "./router";
 import store from "./store";
 import api from "./services/api";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 const app = createApp(App);
 
@@ -24,7 +26,7 @@ api.interceptors.response.use(
   (error) => {
     // Handle error response here
     return Promise.reject(error);
-  }
+  },
 );
 
 // Add the Axios instance to the Vue app instance

@@ -4,7 +4,6 @@ const schemaOptions = ({
   ...rest
 } = {}) => ({
   strict: true,
-  useNestedStrict: true,
   toJSON: {
     virtuals: true,
     getters: true,

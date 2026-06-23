@@ -3,9 +3,8 @@ const config = require("../config");
 
 const { DB_URI } = config;
 console.log(DB_URI);
+// Mongoose 6+ uses these settings by default; only pass timeout options.
 const mongooseConnectionOptions = {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
   serverSelectionTimeoutMS: 5000,
   socketTimeoutMS: 45000,
 };
